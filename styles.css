@@ -1,0 +1,44 @@
+/* styles.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.container {
+    max-width: 800px; /* 最大幅 */
+    width: 100%;
+    padding: 0; /* 余白をなくす */
+    background: none; /* 背景色をなくす */
+    box-shadow: none; /* 影をなくす */
+    border-radius: 0; /* 角丸をなくす */
+    overflow: visible;
+}
+
+.profile-section {
+    margin-bottom: 0; /* 画像同士の隙間をなくす */
+    text-align: center;
+}
+
+.profile-image {
+    width: 100%; /* 横幅を100%に */
+    height: auto; /* 高さは自動調整 */
+    border-radius: 0; /* 角丸をなくす */
+    display: block; /* 画像下の隙間対策 */
+    vertical-align: top; /* 念のため */
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+}
